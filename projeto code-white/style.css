@@ -87,9 +87,9 @@ p {
 @media screen and (max-width:750px) {
 
     header {
-        position: relative;
-        top: 6;
-        width: 100%;
+        position:relative;
+        top:6;
+        width:100%;
         padding-left: 256px;
         margin: 0;
     }
@@ -102,11 +102,11 @@ p {
     }
 
     body {
-        position: relative;
+       position: relative;
         right: 20px;
         align-items: center;
         width: 135%;
-        height: 133vh;
+        height: 133vh; 
     }
 
 
